@@ -48,7 +48,7 @@ pip install -r requirements.txt
 Create a `.env` file and add your Gemini API key:
 
 ```env
-GEMINI_API_KEY=your_api_key
+GEMINI_API_KEY=api_key
 GEMINI_MODEL=gemini-3.5-flash-lite
 ```
 
