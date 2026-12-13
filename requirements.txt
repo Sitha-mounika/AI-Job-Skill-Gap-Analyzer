@@ -1,0 +1,7 @@
+streamlit
+google-genai
+python-dotenv
+pymupdf
+pandas
+plotly
+reportlab
